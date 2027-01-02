@@ -29,6 +29,16 @@ uvx ffmpeg-mcp-studio
 - **Everyday FFmpeg.** Clip, crop, scale, overlay, join with transitions, extract frames and audio, make GIFs.
 - **Private.** Every render and transcription runs locally. Your videos are never uploaded.
 
+## See it in action
+
+<figure class="fm-demo">
+  <video controls playsinline preload="none" width="720" height="1280" poster="assets/demo/b75-reel.jpg" aria-label="Sample Reel: a B75 pour-over coffee in three stacked panels, prep, pour and serve">
+    <source src="assets/demo/b75-reel.mp4" type="video/mp4">
+    <a href="assets/demo/b75-reel.mp4">Watch the sample Reel</a>
+  </video>
+  <figcaption>Prep, pour and serve, cut from one 5½-minute phone recording. Claude edited this one with custom FFmpeg commands; the three-panel layout is not a built-in tool yet.</figcaption>
+</figure>
+
 ## How it works
 
 You describe the edit in plain English:
