@@ -132,6 +132,24 @@
   color: var(--md-default-fg-color--light);
 }
 
+.md-typeset .fm-demo {
+  width: 100%;
+  max-width: 300px;
+  margin: 1.2rem auto;
+}
+
+.md-typeset .fm-demo video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--fm-line);
+  border-radius: 12px;
+}
+
+[data-md-color-scheme="slate"] .md-typeset .fm-demo video {
+  border-color: #2e2c2a;
+}
+
 .md-typeset .fm-sr-only {
   position: absolute;
   width: 1px;
